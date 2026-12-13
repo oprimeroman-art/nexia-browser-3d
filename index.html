@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11141a" />
+    <title>Urban Garage • Nexia N150</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Трёхмерная сцена гаража"></canvas>
+    <div id="vignette"></div>
+    <div id="hud">
+      <header>
+        <div class="brand"><i></i><i></i>URBAN <b>GARAGE</b></div>
+        <div id="location">ГСК «СЕВЕР» &nbsp; / &nbsp; БОКС 07</div>
+      </header>
+      <aside>
+        <button id="sound" title="Звук (M)" aria-label="Звук"></button>
+        <button id="help" title="Управление (F1)" aria-label="Управление">?</button>
+        <button id="full" title="На весь экран (F)" aria-label="На весь экран">
+          <svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg>
+        </button>
+      </aside>
+      <section id="map"><canvas width="360" height="360"></canvas></section>
+      <div id="buttons"></div>
+      <section id="dial">
+        <svg viewBox="0 0 180 180" id="gauge"></svg>
+        <div id="speed">0</div>
+        <small>КМ/Ч</small><span id="gear">N</span>
+      </section>
+      <div id="toast" role="status"></div>
+      <section id="studio">
+        <div class="stripe">БОКС 07 &nbsp; / &nbsp; ТЮНИНГ</div>
+        <h1>DAEWOO <strong>NEXIA</strong> <em>N150</em></h1>
+        <div id="options"></div>
+        <footer>
+          <button id="save">Готово <kbd>Enter</kbd></button><button id="cancel">Отмена <kbd>Esc</kbd></button>
+        </footer>
+        <p>Потяни мышью, чтобы осмотреть машину</p>
+      </section>
+      <dialog id="guide">
+        <button id="close" aria-label="Закрыть">×</button>
+        <h2>Управление</h2>
+        <div id="keys"></div>
+        <button id="resume">Вернуться в игру</button>
+      </dialog>
+    </div>
+    <div id="load">
+      <div class="brand"><i></i><i></i>URBAN <b>GARAGE</b></div>
+      <div id="status">Открываем бокс…</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
